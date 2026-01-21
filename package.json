@@ -1,8 +1,8 @@
 {
+  "homepage": "https://oldasdino.github.io/website",
   "name": "my-app",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://OldAsDino.github.io/website",
   "dependencies": {
     "@react-spring/parallax": "^10.0.3",
     "@testing-library/dom": "^10.4.1",
