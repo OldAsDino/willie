@@ -1,0 +1,31 @@
+.h1-center {
+    text-align: center;
+    font-size: 4rem;
+    font-family: 'Rockwell', 'Arial Narrow', Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding-top: 10%;
+    align-items: center;
+    color: white;
+opacity: 1;
+}
+
+.content{
+    position: relative;
+    padding-top: .5%;
+    font-family: "SmoothieGarde", "Rockwell", "SF Pro Text";
+    text-align: center;
+    font-size: 5rem;
+    color: white;
+    opacity: 1;
+}
+
+.background-image {
+    background-image: url('https://images.pexels.com/photos/1525041/pexels-photo-1525041.jpeg?_gl=1*nc4fp*_ga*ODExNjQyODY1LjE3NjgxMDg4MTc.*_ga_8JE65Q40S6*czE3NjgxMDg4MTYkbzEkZzEkdDE3NjgxMDg4MzEkajQ1JGwwJGgw');
+    height: 200vh;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    opacity: 0.7;
+}
+
